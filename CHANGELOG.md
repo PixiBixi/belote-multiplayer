@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v1.1.25](https://github.com/PixiBixi/belote-multiplayer/compare/95f1212d6943f50a1417d012635b57b4700ef764..v1.1.25) - 2026-11-29
+#### Miscellaneous Chores
+- (**deps**) update zizmorcore/zizmor-action action to v0.9.2 (#27) - ([95f1212](https://github.com/PixiBixi/belote-multiplayer/commit/95f1212d6943f50a1417d012635b57b4700ef764)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v1.1.24](https://github.com/PixiBixi/belote-multiplayer/compare/994bc75ac783beee6cfbf18cdc252c765696510d..v1.1.24) - 2026-11-29
 #### Miscellaneous Chores
 - (**deps**) update dependency typescript-eslint to v8.74.0 (#26) - ([994bc75](https://github.com/PixiBixi/belote-multiplayer/commit/994bc75ac783beee6cfbf18cdc252c765696510d)) - renovate[bot], renovate[bot]
