@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v1.1.26](https://github.com/PixiBixi/belote-multiplayer/compare/4c85ceaa593152024fc75495cf99502a569bab7d..v1.1.26) - 2026-11-30
+#### Miscellaneous Chores
+- (**deps**) update dependency @types/node to v26.6.7 (#28) - ([4c85cea](https://github.com/PixiBixi/belote-multiplayer/commit/4c85ceaa593152024fc75495cf99502a569bab7d)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v1.1.25](https://github.com/PixiBixi/belote-multiplayer/compare/95f1212d6943f50a1417d012635b57b4700ef764..v1.1.25) - 2026-11-29
 #### Miscellaneous Chores
 - (**deps**) update zizmorcore/zizmor-action action to v0.9.2 (#27) - ([95f1212](https://github.com/PixiBixi/belote-multiplayer/commit/95f1212d6943f50a1417d012635b57b4700ef764)) - renovate[bot], renovate[bot]
