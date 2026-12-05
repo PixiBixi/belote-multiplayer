@@ -2,6 +2,13 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v1.1.27](https://github.com/PixiBixi/belote-multiplayer/compare/7df1f0dfaef3352b2795bec9ce664ed4da7da66c..v1.1.27) - 2026-12-05
+#### Miscellaneous Chores
+- (**deps**) update dev-dependencies (#30) - ([5e8f539](https://github.com/PixiBixi/belote-multiplayer/commit/5e8f539f1799e3325dafb17060cd53bd5f92f76c)) - renovate[bot], renovate[bot]
+- (**deps**) lock file maintenance (#29) - ([7df1f0d](https://github.com/PixiBixi/belote-multiplayer/commit/7df1f0dfaef3352b2795bec9ce664ed4da7da66c)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v1.1.26](https://github.com/PixiBixi/belote-multiplayer/compare/4c85ceaa593152024fc75495cf99502a569bab7d..v1.1.26) - 2026-11-30
 #### Miscellaneous Chores
 - (**deps**) update dependency @types/node to v26.6.7 (#28) - ([4c85cea](https://github.com/PixiBixi/belote-multiplayer/commit/4c85ceaa593152024fc75495cf99502a569bab7d)) - renovate[bot], renovate[bot]
