@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v1.1.29](https://github.com/PixiBixi/belote-multiplayer/compare/d9eec3be141fc568b01c5fdf77a878108f20f2a2..v1.1.29) - 2026-12-07
+#### Miscellaneous Chores
+- (**deps**) lock file maintenance (#33) - ([d9eec3b](https://github.com/PixiBixi/belote-multiplayer/commit/d9eec3be141fc568b01c5fdf77a878108f20f2a2)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v1.1.28](https://github.com/PixiBixi/belote-multiplayer/compare/b1e74274d5a742e65add5debc9a0d7b61a81c146..v1.1.28) - 2026-12-05
 #### Bug Fixes
 - (**deps**) update dependency @fastify/static to v11 (#31) - ([b1e7427](https://github.com/PixiBixi/belote-multiplayer/commit/b1e74274d5a742e65add5debc9a0d7b61a81c146)) - renovate[bot], renovate[bot]
