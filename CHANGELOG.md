@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v1.1.30](https://github.com/PixiBixi/belote-multiplayer/compare/061cee127746cc8265e0d593a67adf184578fc2b..v1.1.30) - 2026-12-13
+#### Miscellaneous Chores
+- (**deps**) update dependency typescript-eslint to v8.75.0 (#32) - ([061cee1](https://github.com/PixiBixi/belote-multiplayer/commit/061cee127746cc8265e0d593a67adf184578fc2b)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v1.1.29](https://github.com/PixiBixi/belote-multiplayer/compare/d9eec3be141fc568b01c5fdf77a878108f20f2a2..v1.1.29) - 2026-12-07
 #### Miscellaneous Chores
 - (**deps**) lock file maintenance (#33) - ([d9eec3b](https://github.com/PixiBixi/belote-multiplayer/commit/d9eec3be141fc568b01c5fdf77a878108f20f2a2)) - renovate[bot], renovate[bot]
