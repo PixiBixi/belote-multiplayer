@@ -1,4 +1,4 @@
-import fc from 'fast-check'
+import * as fc from 'fast-check'
 import { describe, expect, it } from 'vitest'
 import { botMove, type BotLevel } from './bot.js'
 import { applyMove, createGame, legalMoves, nextHand } from './game.js'
@@ -52,8 +52,8 @@ const rulesArb = fc.record<TableRules>({
 })
 
 describe('full games with random legal moves', () => {
-  it('conserves the 32 cards and scores 162 or 250 a hand', () => {
-    fc.assert(
+  it('conserves the 32 cards and scores 162 or 250 a hand', async () => {
+    await fc.assert(
       fc.property(
         fc.integer(),
         rulesArb,
