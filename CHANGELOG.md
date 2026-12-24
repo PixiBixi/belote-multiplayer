@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v1.1.39](https://github.com/PixiBixi/belote-multiplayer/compare/8d4b39dfd5d4449e31cbb93591d402aabb1e9e89..v1.1.39) - 2026-12-24
+#### Miscellaneous Chores
+- (**deps**) update step-security/harden-runner action to v2.24.1 (#47) - ([8d4b39d](https://github.com/PixiBixi/belote-multiplayer/commit/8d4b39dfd5d4449e31cbb93591d402aabb1e9e89)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v1.1.38](https://github.com/PixiBixi/belote-multiplayer/compare/8d56c546003ce5fa54dfbcca70b4d4740c7219fd..v1.1.38) - 2026-12-24
 #### Miscellaneous Chores
 - (**deps**) update dependency fast-check to v5 (#45) - ([8d56c54](https://github.com/PixiBixi/belote-multiplayer/commit/8d56c546003ce5fa54dfbcca70b4d4740c7219fd)) - renovate[bot], renovate[bot], PixiBixi
