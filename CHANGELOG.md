@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v1.1.41](https://github.com/PixiBixi/belote-multiplayer/compare/a659d13a8c62c1329449b91970a995df70019323..v1.1.41) - 2026-12-28
+#### Miscellaneous Chores
+- (**deps**) update dependency @vitejs/plugin-react to v6.4.0 (#49) - ([a659d13](https://github.com/PixiBixi/belote-multiplayer/commit/a659d13a8c62c1329449b91970a995df70019323)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v1.1.40](https://github.com/PixiBixi/belote-multiplayer/compare/f5d6c35d6d000d3e396ae789a26bb6ab51fa3cad..v1.1.40) - 2026-12-26
 #### Miscellaneous Chores
 - (**deps**) update dependency typescript-eslint to v8.77.0 (#48) - ([f5d6c35](https://github.com/PixiBixi/belote-multiplayer/commit/f5d6c35d6d000d3e396ae789a26bb6ab51fa3cad)) - renovate[bot], renovate[bot]
